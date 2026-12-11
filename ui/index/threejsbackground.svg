@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_2" data-name="Capa 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1429.91 303.11">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        opacity: .11;
+      }
+
+      .cls-3 {
+        mask: url(#mask-1);
+      }
+
+      .cls-4 {
+        fill: url(#Degradado_sin_nombre_650);
+      }
+
+      .cls-5 {
+        mask: url(#mask);
+      }
+
+      .cls-6 {
+        fill: url(#Degradado_sin_nombre_623);
+      }
+
+      .cls-7 {
+        fill: none;
+      }
+
+      .cls-8 {
+        mask: url(#mask-2);
+      }
+
+      .cls-9 {
+        fill: url(#Degradado_sin_nombre_627);
+      }
+
+      .cls-10 {
+        fill: url(#Degradado_sin_nombre_647);
+      }
+
+      .cls-2, .cls-11 {
+        fill: #005141;
+      }
+
+      .cls-12 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <linearGradient id="Degradado_sin_nombre_650" data-name="Degradado sin nombre 650" x1="712" y1="252.25" x2="712" y2="325.9" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".15" stop-color="#ccc"/>
+      <stop offset=".38" stop-color="#848484"/>
+      <stop offset=".6" stop-color="#4b4b4b"/>
+      <stop offset=".77" stop-color="#222"/>
+      <stop offset=".92" stop-color="#090909"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <linearGradient id="Degradado_sin_nombre_647" data-name="Degradado sin nombre 647" x1="712" y1="241.46" x2="712" y2="116.28" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".03" stop-color="#e8e8e8"/>
+      <stop offset=".12" stop-color="#b2b2b2"/>
+      <stop offset=".21" stop-color="#838383"/>
+      <stop offset=".31" stop-color="#5a5a5a"/>
+      <stop offset=".4" stop-color="#393939"/>
+      <stop offset=".5" stop-color="#202020"/>
+      <stop offset=".6" stop-color="#0e0e0e"/>
+      <stop offset=".71" stop-color="#030303"/>
+      <stop offset=".83" stop-color="#000"/>
+    </linearGradient>
+    <mask id="mask" x="-3306.78" y="0" width="8016.1" height="1592.01" maskUnits="userSpaceOnUse">
+      <g>
+        <rect class="cls-4" x="0" y="212.09" width="1424" height="101.11"/>
+        <rect class="cls-10" x="0" width="1424" height="244.26"/>
+      </g>
+    </mask>
+    <clipPath id="clippath">
+      <rect class="cls-7" x="0" width="1424" height="303.11"/>
+    </clipPath>
+    <linearGradient id="Degradado_sin_nombre_623" data-name="Degradado sin nombre 623" x1="712.16" y1="174.88" x2="712.16" y2="-9.91" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".11" stop-color="#fafafa"/>
+      <stop offset=".23" stop-color="#ececec"/>
+      <stop offset=".36" stop-color="#d6d6d6"/>
+      <stop offset=".5" stop-color="#b6b6b6"/>
+      <stop offset=".64" stop-color="#8e8e8e"/>
+      <stop offset=".78" stop-color="#5c5c5c"/>
+      <stop offset=".92" stop-color="#222"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <mask id="mask-1" x="619.77" y="2.58" width="184.79" height="180.51" maskUnits="userSpaceOnUse">
+      <rect class="cls-6" x="619.77" y="2.58" width="184.79" height="180.51"/>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_627" data-name="Degradado sin nombre 627" x1="712" y1="16.25" x2="712" y2="187.83" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".92" stop-color="#000"/>
+    </linearGradient>
+    <mask id="mask-2" x="0" y="17.13" width="1429.91" height="197.64" maskUnits="userSpaceOnUse">
+      <rect class="cls-9" y="17.13" width="1424" height="196.38"/>
+    </mask>
+  </defs>
+  <g id="index">
+    <g>
+      <g class="cls-5">
+        <g class="cls-12">
+          <g>
+            <path class="cls-11" d="M4709.31,1592.01H-3306.78l2.23-.96L-10.84,176.37l1424.3.04L4709.31,1592.01ZM-3301.92,1591.01h8006.37L1413.16,177.37H-10.63L-3301.92,1591.01Z"/>
+            <rect class="cls-11" x="-279.56" y="291.84" width="1961.66" height="1"/>
+            <rect class="cls-11" x="-249.65" y="278.99" width="1901.82" height="1"/>
+            <rect class="cls-11" x="-221.5" y="266.9" width="1845.52" height="1"/>
+            <rect class="cls-11" x="-194.97" y="255.5" width="1792.46" height="1"/>
+            <rect class="cls-11" x="-169.92" y="244.74" width="1742.37" height="1"/>
+            <rect class="cls-11" x="-146.24" y="234.57" width="1695" height="1"/>
+            <rect class="cls-11" x="-123.8" y="224.94" width="1650.14" height="1"/>
+            <rect class="cls-11" x="-102.53" y="215.8" width="1607.59" height="1"/>
+            <rect class="cls-11" x="-82.33" y="207.12" width="1567.18" height="1"/>
+            <rect class="cls-11" x="-63.11" y="198.87" width="1528.75" height="1"/>
+            <rect class="cls-11" x="-44.82" y="191.01" width="1492.16" height="1"/>
+            <rect class="cls-11" x="-27.38" y="183.52" width="1457.29" height="1"/>
+            <rect class="cls-11" x="2928.53" y="-824.41" width="1" height="3417.2" transform="translate(911.6118 3184.4169) rotate(-65.5452)"/>
+            <rect class="cls-11" x="2797.48" y="-741.57" width="1" height="3251.52" transform="translate(784.5412 3018.8017) rotate(-64.2103)"/>
+            <rect class="cls-11" x="2666.44" y="-659.71" width="1" height="3087.8" transform="translate(659.1685 2849.699) rotate(-62.7329)"/>
+            <rect class="cls-11" x="2535.39" y="-578.98" width="1" height="2926.35" transform="translate(535.9919 2676.6615) rotate(-61.0914)"/>
+            <rect class="cls-11" x="2404.35" y="-499.6" width="1" height="2767.58" transform="translate(415.6621 2499.1939) rotate(-59.2598)"/>
+            <rect class="cls-11" x="2273.3" y="-421.8" width="1" height="2611.99" transform="translate(299.0374 2316.7697) rotate(-57.2078)"/>
+            <rect class="cls-11" x="2142.26" y="-345.89" width="1" height="2460.17" transform="translate(187.2413 2128.8461) rotate(-54.8992)"/>
+            <rect class="cls-11" x="2011.21" y="-272.24" width="1" height="2312.86" transform="translate(81.7518 1934.9233) rotate(-52.2918)"/>
+            <rect class="cls-11" x="1880.17" y="-201.3" width="1" height="2170.99" transform="translate(-15.5033 1734.6295) rotate(-49.3368)"/>
+            <rect class="cls-11" x="1749.12" y="-133.65" width="1" height="2035.68" transform="translate(-102.0375 1527.8775) rotate(-45.9791)"/>
+            <rect class="cls-11" x="1618.08" y="-69.98" width="1" height="1908.35" transform="translate(-174.7148 1315.1125) rotate(-42.1585)"/>
+            <rect class="cls-11" x="1487.03" y="-11.15" width="1" height="1790.68" transform="translate(-229.7231 1097.6918) rotate(-37.8143)"/>
+            <rect class="cls-11" x="1355.99" y="41.84" width="1" height="1684.71" transform="translate(-262.72 878.39) rotate(-32.89)"/>
+            <rect class="cls-11" x="1224.94" y="87.81" width="1" height="1592.77" transform="translate(-269.26 662.01) rotate(-27.36)"/>
+            <rect class="cls-11" x="1093.9" y="125.49" width="1" height="1517.41" transform="translate(-245.74 455.79) rotate(-21.21)"/>
+            <rect class="cls-11" x="962.85" y="153.59" width="1" height="1461.21" transform="translate(-190.74 269.45) rotate(-14.5)"/>
+            <rect class="cls-11" x="831.81" y="170.98" width="1" height="1426.42" transform="translate(-106.55 114.07) rotate(-7.37)"/>
+            <rect class="cls-11" x="700.76" y="176.87" width="1" height="1414.64"/>
+            <rect class="cls-11" x="-142.99" y="883.69" width="1426.42" height="1" transform="translate(-380.1273 1335.6214) rotate(-82.5903)"/>
+            <rect class="cls-11" x="-291.43" y="883.69" width="1461.21" height="1" transform="translate(-526.7341 1088.377) rotate(-75.5227)"/>
+            <rect class="cls-11" x="-450.58" y="883.69" width="1517.41" height="1" transform="translate(-627.66 852.08) rotate(-68.82)"/>
+            <rect class="cls-11" x="-619.3" y="883.69" width="1592.77" height="1" transform="translate(-689.72 635.59) rotate(-62.67)"/>
+            <rect class="cls-11" x="-796.31" y="883.69" width="1684.71" height="1" transform="translate(-721.48 442.8) rotate(-57.12)"/>
+            <rect class="cls-11" x="-980.34" y="883.69" width="1790.68" height="1" transform="translate(-731.33 274.86) rotate(-52.18)"/>
+            <rect class="cls-11" x="-1170.22" y="883.69" width="1908.35" height="1" transform="translate(-726.06 130.29) rotate(-47.81)"/>
+            <rect class="cls-11" x="-1364.94" y="883.69" width="2035.68" height="1" transform="translate(-712.09 7.24) rotate(-44.03)"/>
+            <rect class="cls-11" x="-1563.63" y="883.69" width="2170.99" height="1" transform="translate(-691.89 -98.01) rotate(-40.68)"/>
+            <rect class="cls-11" x="-1765.62" y="883.69" width="2312.86" height="1" transform="translate(-667.86 -187.94) rotate(-37.7)"/>
+            <rect class="cls-11" x="-1970.31" y="883.69" width="2460.17" height="1" transform="translate(-643.07 -264.85) rotate(-35.1)"/>
+            <rect class="cls-11" x="-2177.27" y="883.69" width="2611.99" height="1" transform="translate(-617.01 -330.82) rotate(-32.76)"/>
+            <rect class="cls-11" x="-2386.11" y="883.69" width="2767.58" height="1" transform="translate(-592.95 -388.15) rotate(-30.75)"/>
+            <rect class="cls-11" x="-2596.54" y="883.69" width="2926.35" height="1" transform="translate(-568.89 -437.81) rotate(-28.92)"/>
+            <rect class="cls-11" x="-2808.31" y="883.69" width="3087.79" height="1" transform="translate(-545.55 -481.01) rotate(-27.27)"/>
+            <rect class="cls-11" x="-3021.22" y="883.69" width="3251.52" height="1" transform="translate(-523.67 -519.05) rotate(-25.79)"/>
+            <rect class="cls-11" x="-3235.1" y="883.69" width="3417.2" height="1" transform="translate(-503.49 -552.98) rotate(-24.48)"/>
+          </g>
+        </g>
+      </g>
+      <g class="cls-3">
+        <g class="cls-1">
+          <path class="cls-11" d="M803.18,102.5c-5.58,45.37-44.26,80.5-91.14,80.5s-85.55-35.13-91.13-80.5H803.18Z"/>
+          <path class="cls-11" d="M803.87,91.18c0,.52,0,1.03-.01,1.55h-183.63c0-.52-.01-1.03-.01-1.55q0-4.5.42-8.89h182.81Q803.87,86.68,803.87,91.18Z"/>
+          <path class="cls-11" d="M801.97,72.51h-179.85q.92-4.47,2.26-8.76h175.32Q801.05,68.04,801.97,72.51Z"/>
+          <path class="cls-11" d="M796.02,53.98h-167.95q1.6-3.61,3.49-7.04h160.97Q794.43,50.38,796.02,53.98Z"/>
+          <path class="cls-11" d="M786.31,37.16h-148.53q1.99-2.73,4.16-5.3h140.21Q784.32,34.43,786.31,37.16Z"/>
+          <path class="cls-11" d="M772.53,22.08h-120.97c1.45-1.26,2.93-2.49,4.46-3.66h112.05C769.6,19.59,771.08,20.82,772.53,22.08Z"/>
+          <path class="cls-11" d="M752.32,8.64h-80.55c1.06-.53,2.15-1.04,3.25-1.52h74.05C750.17,7.6,751.25,8.11,752.32,8.64Z"/>
+        </g>
+      </g>
+      <g class="cls-8">
+        <path class="cls-2" d="M1429.91,214.77H0v-127.26l59.33-44.93,196.07,132.8L405.78,23.12l144.26,64.39,76.84,37.99c3.24,7.97,11.68,25.61,30.71,39.62,23.69,17.45,48.56,18.03,56.74,17.87,9.1-.35,34.7-2.56,57.4-21.78,12.35-10.46,19.33-22.12,23.12-29.89q44.57-21.91,89.15-43.81l113.19,65.36,181.92-65.38,148.12,48,102.68-47.98V214.77Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

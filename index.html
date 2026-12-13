@@ -1,0 +1,233 @@
+<html>
+<head>
+<style>
+* { box-sizing: border-box; }
+body {
+    background: #FFEFBA;  /* fallback for old browsers */
+    background: -webkit-linear-gradient(to bottom, #FFFFFF, #FFEFBA);  /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to bottom, #FFFFFF, #FFEFBA);
+    min-height: 100vh;}  /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+.escenarioindex {
+    position:relative;
+    width: min(95%, 1424px);
+    margin: 0 auto;
+}
+.framesvg {
+    position:absolute;
+    inset:0;
+    pointer-events: none;
+}
+.framesvg img {
+    object-fit: fill;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+header {
+    position: relative;
+    /* background: #00ff00; */
+    padding: 5% 10%;
+    aspect-ratio: 1121 / 50;
+    width: 100%;
+    height: fit-content;
+    margin: 10 auto;
+    z-index: 1;
+}
+header .botonindex{
+    position: absolute;
+    width: 8%;
+    height: fit-content;
+    bottom:55%;
+    left:20%;
+    z-index: 2;
+}
+header .botonport{
+    position: absolute;
+    width: 12%;
+    height: fit-content;
+    bottom:55%;
+    right:20%;
+    z-index: 2;
+}
+.escenario3d {
+    position:relative;
+    width: min(95%, 1424px);
+    margin: 0 auto;
+}
+.fondo3d {
+    /* background: #00ff00; */
+    pointer-events: none;
+    margin : 10 auto;
+    position: relative;
+    width: 85%;
+    height: fit-content ;
+    aspect-ratio: 1424 / 131;
+    z-index: 1;
+}
+.escenario3d .bh_1 {
+    position:absolute;
+    width:30% ;
+    height:30% ;
+    right: 14%;
+    bottom: 33%;
+    z-index: 2;
+}
+.escenario3d .bh_2 {
+    position:absolute;
+    width:30% ;
+    height:30% ;
+    left: 14%;
+    bottom: 25%;
+    z-index: 2;
+}
+.escenario3d .bh_3 {
+    position:absolute;
+    width:30% ;
+    height:30% ;
+    left: 14%;
+    top: 4%;
+    z-index: 2;
+}
+.escenario3d .bdisenog {
+    position:absolute;
+    width:20% ;
+    height:fit-content;
+    left: 13%;
+    bottom: 98%;
+    z-index: 3;
+}
+.escenario3d .bdisenou {
+    position:absolute;
+    width:20% ;
+    height:fit-content ;
+    left: 14%;
+    bottom: 55%;
+    z-index: 3;
+}
+.escenario3d .barte3d {
+    position:absolute;
+    width:12% ;
+    height:fit-content;
+    right: 18%;
+    top: 15%;
+    z-index: 3;
+}
+.muneco3d {
+    /* background: #00ff00; */
+    position: absolute;
+    top: -20%;
+    left:41.5%;
+    width: 17%;
+    aspect-ratio: 250 / 320;
+    z-index: 3;
+}
+.nombre {
+    /* background: #00ff00; */
+    width: 100%;
+    height: fit-content;
+    margin: 10 auto;
+    padding: 0% 18%;
+    aspect-ratio: 1013 / 155;
+    z-index: 1;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+footer {
+    position:relative;
+    width: min(95%, 1424px);
+    margin: 0 auto;
+}
+footer .behance{
+    position:absolute;
+    left: 44%;
+    height: fit-content;
+    width: 4%;
+    bottom: 3%;
+    z-index: 1;
+}
+footer .linkedin{
+    position:absolute;
+    right: 44%;
+    height: fit-content;
+    width: 4%;
+    bottom: 3%;
+    z-index: 1;
+}
+</style>
+</head>
+<body>
+<div class = escenarioindex>
+    <header>
+        <img
+        class="botonindex"
+        src="buttons\index\index_indexbutton.svg"
+        alt="boton que dice inicio" />
+        <a href="portfolio.html"><img
+        class="botonport"
+        src="buttons\index\index_portfoliobutton.svg"
+        alt="boton que dice portafolio"></a>
+        <img
+        class="header_bar"
+        src="ui\index\indexbar.svg"
+        alt="barrita"/>
+    </header>
+    <div class="escenario3d">
+        <img
+        class="bh_1"
+        src="ui\index\buttonholder1.svg" />
+        <img
+        class="bh_2"
+        src="ui\index\buttonholder2.svg" />
+         <img
+        class="bh_3"
+        src="ui\index\buttonholder3.svg" />
+        <a href="portfolio.html"><img
+        class="bdisenog"
+        src="buttons\index\button3.svg"
+        alt="botón diseño gráfico" /></a>
+        <a href="portfolio.html"><img
+        class="bdisenou"
+        src="buttons\index\button2.svg"
+        alt="botón diseño ui/ux" /></a>
+        <a href="portfolio.html"><img
+        class="barte3d"
+        src="buttons\index\button1.svg"
+        alt="botón arte 3d" /></a>
+        <div class="fondo3d">
+            <img
+            class="fondo3dimg"
+            src="ui\index\threejsbackground.svg"
+            alt="fondo synthwave para modelo 3d" />
+        </div>
+        <div class="muneco3d">
+            <img
+            class="mocup"
+            src="ui\index\muneco_mocup.svg" />
+        </div>
+    </div>
+    <div class="nombre">
+        <img
+        class="nombre_svg"
+        src="ui\index\name.svg"
+        alt="nombre en svg" />
+    </div>
+    <div class="framesvg">
+        <img
+        class="frames"
+        src="ui\index\indexframe.svg"
+        alt="frames en svg">
+    </div>
+    <footer>
+    <a href="https://www.behance.net/camilocardenas16lx" target="_blank"><img class="behance"
+    src="buttons\index\behancebutton.svg"
+    alt="boton behance"/></a>
+    <a href="https://www.linkedin.com/in/camilocardenas1618/" target="_blank"><img class="linkedin"
+    src="buttons\index\linkedinbutton.svg"
+    alt="boton linkedin"/></a>
+</footer>
+</div>
+</body>        
+</html>

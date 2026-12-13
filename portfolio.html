@@ -1,15 +1,78 @@
 <html>
 <head>
 <style>
-    body {
+* { box-sizing: border-box; }
+body {
     background: #FFEFBA;  /* fallback for old browsers */
     background: -webkit-linear-gradient(to bottom, #FFFFFF, #FFEFBA);  /* Chrome 10-25, Safari 5.1-6 */
     background: linear-gradient(to bottom, #FFFFFF, #FFEFBA);
     min-height: 100vh;}  /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+.escenarioindex {
+    position:relative;
+    width: min(95%, 1424px);
+    margin: 0 auto;
+}
+.framesvg {
+    position:absolute;
+    inset:0;
+    pointer-events: none;
+}
+.framesvg img {
+    object-fit: fill;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+header {
+    position: relative;
+    /* background: #00ff00; */
+    padding: 5% 10%;
+    aspect-ratio: 1121 / 50;
+    width: 100%;
+    height: fit-content;
+    margin: 10 auto;
+    z-index: 1;
+}
+header .botonindex_port{
+    position: absolute;
+    width: 8%;
+    height: fit-content;
+    bottom:55%;
+    left:20%;
+    z-index: 2;
+}
+header .botonport_port{
+    position: absolute;
+    width: 12%;
+    height: fit-content;
+    bottom:55%;
+    right:20%;
+    z-index: 2;
+}
 </style>
 </head>
 <body>
-<center><h5>Hola este es mi portafolio</h5></center>
-<center><a href="/index.html"<h3>Volver al inicio</h3></a></center>
+    <div class = escenarioport>
+        <header>
+            <img
+            class="barrita"
+            src="ui\portfolio\portfoliobar.svg"
+            alt="barra header" />
+            <a href="index.html"><img
+            class="botonindex_port"
+            src="buttons\portfolio\portfolio_indexbutton.svg"
+            alt="boton que dice inicio" /></a>
+            <img
+            class="botonport_port"
+            src="buttons\portfolio\portfolio_portfoliobutton.svg"
+            alt="boton que dice portafolio">
+        </header>
+    </div>
+    <div class="framesvg">
+        <img
+        class="frames"
+        src="ui\portfolio\portfolioframe.svg"
+        alt="frames en svg">
+    </div>
 </body>
 </html>

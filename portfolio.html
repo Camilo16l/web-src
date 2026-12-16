@@ -7,21 +7,10 @@ body {
     background: -webkit-linear-gradient(to bottom, #FFFFFF, #FFEFBA);  /* Chrome 10-25, Safari 5.1-6 */
     background: linear-gradient(to bottom, #FFFFFF, #FFEFBA);
     min-height: 100vh;}  /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
-.escenarioindex {
+.escenario_p {
     position:relative;
-    width: min(95%, 1424px);
     margin: 0 auto;
-}
-.framesvg {
-    position:absolute;
-    inset:0;
-    pointer-events: none;
-}
-.framesvg img {
-    object-fit: fill;
-    width: 100%;
-    height: 100%;
-    pointer-events: none;
+    aspect-ratio: 1925px 1090px;
 }
 header {
     position: relative;
@@ -33,7 +22,7 @@ header {
     margin: 10 auto;
     z-index: 1;
 }
-header .botonindex_port{
+header .botonindex_p{
     position: absolute;
     width: 8%;
     height: fit-content;
@@ -41,7 +30,7 @@ header .botonindex_port{
     left:20%;
     z-index: 2;
 }
-header .botonport_port{
+header .botonport_p{
     position: absolute;
     width: 12%;
     height: fit-content;
@@ -49,30 +38,151 @@ header .botonport_port{
     right:20%;
     z-index: 2;
 }
+.holders
+{
+    position: relative;
+    width: min(95%, 1424px);
+    margin: -50 -70;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 2%;
+}
+.buttons_holder
+{
+inset: 0;
+position:absolute;
+top:0%;
+left:10%;
+height: 250px ;
+width: 210px ;
+}
+.svg_disenog
+{
+    position:absolute;
+    width: fit-content;
+    height: 10%;
+    top:5%;
+}
+.svg_disenou
+{
+    position:absolute;
+    width: fit-content;
+    height: 10%;
+    top:25%
+}
+.svg_arte3d
+{
+    position:absolute;
+    width: fit-content;
+    height: 10%;
+    top:45%
+}
+.image_holder{
+    flex: 0 0 57%;
+    width: 57%;
+    height: 540px;
+    margin: 0 ;
+}
+.svg_imageholder {
+    display: block;
+    height: 100%;
+    width: 100%;
+    margin: -80 300;
+}
+.desc_holder{
+    position: relative;
+    width: 18%;
+    flex: 0 0 18%;
+    height: 540px;
+    margin: auto;
+}
+.svg_descriptionholder
+{
+    display: block;
+    height: 100%;
+    width: 100%;
+    margin: -80 170;
+}
+.thumbnails
+{
+    position:relative;
+    /* background: #00f00A; */
+    margin: 0 auto;
+    top: 75%;
+}
+.thumbnails .thumbnail_tmpt
+{
+    position:relative;
+    inset: 0;
+    width: fit-content;
+    height: 30%;
+    margin: 0 auto;
+}
+.thumbnails .thumbnail_selected
+{
+    position:relative;
+    inset: 0;
+    width: fit-content;
+    height: 30%;
+    margin: 0 auto;
+}
 </style>
 </head>
 <body>
-    <div class = escenarioport>
-        <header>
-            <img
-            class="barrita"
-            src="ui\portfolio\portfoliobar.svg"
-            alt="barra header" />
-            <a href="index.html"><img
-            class="botonindex_port"
-            src="buttons\portfolio\portfolio_indexbutton.svg"
-            alt="boton que dice inicio" /></a>
-            <img
-            class="botonport_port"
-            src="buttons\portfolio\portfolio_portfoliobutton.svg"
-            alt="boton que dice portafolio">
-        </header>
-    </div>
-    <div class="framesvg">
+    <div class = escenario_p>
+    <header>
+        <a href="index.html"><img
+        class="botonindex_p"
+        src="buttons\portfolio\portfolio_indexbutton.svg"
+        alt="boton que dice inicio" /></a>
         <img
-        class="frames"
-        src="ui\portfolio\portfolioframe.svg"
-        alt="frames en svg">
+        class="botonport_p"
+        src="buttons\portfolio\portfolio_portfoliobutton.svg"
+        alt="boton que dice portafolio">
+        <img
+        class="header_bar"
+        src="ui\index\indexbar.svg"
+        alt="barrita"/>
+    </header>
+    <div class = "holders">
+        <div class="buttons_holder">
+            <img
+            class="svg_disenog"
+            src="buttons\portfolio\disenog_inactive.svg"
+            alt="botón de diseño gráfico"/>
+            <img
+            class="svg_disenou"
+            src="buttons\portfolio\disenou_inactive.svg"
+            alt="botón de diseño ui/ux"/>
+            <img
+            class="svg_arte3d"
+            src="buttons\portfolio\arte3d_inactive.svg"
+            alt="botón de diseño ui/ux"/>
+        </div>
+        <div class="image_holder">
+            <img
+            class="svg_imageholder"
+            src="ui\portfolio\image_holder.svg"
+            alt="holder de imagenes" />
+        </div>
+        <div class="desc_holder">
+            <img
+            class="svg_descriptionholder"
+            src="ui\portfolio\description_holder.svg"
+            alt="holder de imagenes" />
+        </div>
     </div>
+    <div class="thumbnails">
+        <img
+        class="thumbnail_tmpt"
+        src="ui/portfolio/thumbnail_holder.svg"
+        alt="miniatura" />
+        <img
+        class="thumbnail_selected"
+        src="ui\portfolio\selected_frame.svg"
+        alt="miniatura seleccionada" />
+    </div>
+</div>
 </body>
 </html>

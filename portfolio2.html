@@ -1,0 +1,159 @@
+<html>
+<head>
+<style>
+* { box-sizing: border-box; }
+body {
+    background: #FFEFBA;  /* fallback for old browsers */
+    background: -webkit-linear-gradient(to bottom, #FFFFFF, #FFEFBA);  /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to bottom, #FFFFFF, #FFEFBA);
+    min-height: 100vh;}  /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+.escenario_p {
+    position:relative;
+    width: min(95%, 1424px);
+    margin: 0 auto;
+}
+header {
+    position: relative;
+    /* background: #00ff00; */
+    padding: 5% 10%;
+    aspect-ratio: 1121 / 50;
+    width: 100%;
+    height: fit-content;
+    margin: 10 auto;
+    z-index: 1;
+}
+header .botonindex_p{
+    position: absolute;
+    width: 8%;
+    height: fit-content;
+    bottom:55%;
+    left:20%;
+    z-index: 2;
+}
+header .botonport_p{
+    position: absolute;
+    width: 12%;
+    height: fit-content;
+    bottom:55%;
+    right:20%;
+    z-index: 2;
+}
+.holders
+{
+    position: relative;
+    width: min(95%, 1424px);
+    margin: 0 auto;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 2%;
+}
+.buttons_holder
+{
+inset: 0;
+position:absolute;
+top:0%;
+left:10%;
+height: 250px ;
+width: 210px ;
+}
+.svg_disenog
+{
+    position:absolute;
+    width: fit-content;
+    height: 10%;
+    top:5%;
+}
+.svg_disenou
+{
+    position:absolute;
+    width: fit-content;
+    height: 10%;
+    top:25%
+}
+.svg_arte3d
+{
+    position:absolute;
+    width: fit-content;
+    height: 10%;
+    top:45%
+}
+.image_holder{
+    flex: 0 0 57%;
+    width: 57%;
+    height: 540px;
+    margin: 0;
+}
+.svg_imageholder {
+    display: block;
+    height: 100%;
+    width: 100%;
+}
+.desc_holder{
+    position: relative;
+    width: 18%;
+    flex: 0 0 18%;
+    height: 540px;
+    margin: 0;
+}
+.svg_descriptionholder
+{
+    display: block;
+    height: 100%;
+    width: 100%;
+}
+</style>
+</head>
+<body>
+    <div class = escenario_p>
+    <header>
+        <a href="index.html"><img
+        class="botonindex_p"
+        src="buttons\portfolio\portfolio_indexbutton.svg"
+        alt="boton que dice inicio" /></a>
+        <img
+        class="botonport_p"
+        src="buttons\portfolio\portfolio_portfoliobutton.svg"
+        alt="boton que dice portafolio">
+        <img
+        class="header_bar"
+        src="ui\index\indexbar.svg"
+        alt="barrita"/>
+    </header>
+    <div class = "holders">
+        <div class="buttons_holder">
+            <img
+            class="svg_disenog"
+            src="buttons\portfolio\disenog_inactive.svg"
+            alt="botón de diseño gráfico"/>
+            <img
+            class="svg_disenou"
+            src="buttons\portfolio\disenou_inactive.svg"
+            alt="botón de diseño ui/ux"/>
+            <img
+            class="svg_arte3d"
+            src="buttons\portfolio\arte3d_inactive.svg"
+            alt="botón de diseño ui/ux"/>
+        </div>
+        <div class="image_holder">
+            <img
+            class="svg_imageholder"
+            src="ui\portfolio\image_holder.svg"
+            alt="holder de imagenes" />
+        </div>
+        <div class="desc_holder">
+            <img
+            class="svg_descriptionholder"
+            src="ui\portfolio\description_holder.svg"
+            alt="holder de imagenes" />
+        </div>
+    </div>
+</div>
+</body>
+</html>
+<!-- CAMBIOS:
+- .image_holder: paso de width 50% + flex 1 + margin auto a flex 0 0 57%, width 57%, height 540px y margin 0, para que quede grande y centrado como en la referencia sin empujar al desc_holder.
+- .svg_imageholder: se corrigio el nombre de la clase (estaba como .svg_imagegolder y no aplicaba) y se puso display block con width y height 100% para que llene el image_holder.
+- .desc_holder: paso de width 25% a width 18% con flex 0 0 18%, height 540px igual al image_holder y margin 0, para que quede angosto a la derecha y con la misma altura y alineacion superior.
+- .svg_descriptionholder: se quito inset 0 y se puso display block con width y height 100% para que llene el desc_holder sin deformar el layout.
+-->
